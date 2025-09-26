@@ -1,0 +1,1 @@
+full contents of server/services/errors.js
